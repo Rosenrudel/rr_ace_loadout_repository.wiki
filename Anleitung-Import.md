@@ -9,4 +9,4 @@
 9. Suche im offenen ACE Arsenal im unteren Bereich nach der Taste `Importieren` und clicke diese einmal.
 10. Es kann kurze Zeit brauchen bis ACE Arsenal den Inhalt deines Zwischenspeichers gelesen hat.
 11. Die Einheit sollte nun mit dem entsprechenden Loadout ausgerüstet sein, welches du weiter anpassen kannst.
-12. Sollte ein Fehler auftreten, [**MELDE DIESEN BITTE!!**](https://github.com/PaxJaromeMalues/rr_ace_loadout_repository/issues/new/choose)!!
+12. Sollte ein Fehler auftreten, [**MELDE DIESEN BITTE!!**](https://github.com/PaxJaromeMalues/rr_ace_loadout_repository/issues/new/choose)
